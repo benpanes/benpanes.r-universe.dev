@@ -1,6 +1,7 @@
 [
   {
     "package": "rGYPSY",
-    "url": "https://github.com/benpanes/rGYPSY"
+    "url": "https://github.com/benpanes/rGYPSY",
+    "branch": "*release"
   }
 ]
